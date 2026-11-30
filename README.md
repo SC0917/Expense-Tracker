@@ -1,53 +1,81 @@
 
 # Personal Expense Tracker
-## A Python Project Using Spec-Driven Development
 
----
+A simple desktop-based Personal Expense Tracker built using Python, Tkinter, and JSON, following the Spec-Driven Development (SDD) approach with GitHub Spec Kit.
 
-# 1. Project Overview
+## 1. Project Overview
 
-Personal Expense Tracker is a simple desktop application developed using Python.
+The Personal Expense Tracker is a desktop application that helps users record, manage, and track their daily expenses.
 
-The application helps users manage their daily expenses, track spending, and calculate total expenses.
+Users can add expenses, view expense history, organize expenses by category, delete records, and calculate their total spending.
 
-### Main Features
+The application uses JSON files for local data storage, so no database server or external database is required.
 
+This project is developed using Spec-Driven Development, where requirements and technical plans guide the implementation process.
+
+## 2. Project Objectives
+
+- Build a simple and user-friendly expense management application.
+- Practise Spec-Driven Development using GitHub Spec Kit.
+- Develop the application entirely using Python.
+- Create a modern desktop interface using Tkinter.
+- Store and manage data using JSON.
+- Maintain modular and readable code.
+- Document the complete development process.
+
+## 3. Features
+
+### Expense Management
 - Add new expenses.
-- View all expenses.
-- Delete expenses.
+- View all recorded expenses.
+- Delete existing expenses.
 - Categorize expenses.
-- Calculate total expenses.
-- Store expense records in JSON.
+- Record expense dates.
+
+### Dashboard
+- Display total expenses.
+- Show expense summaries.
+- Display expense history.
+- Provide an organized overview of spending.
+
+### Data Management
+- Store expenses in JSON format.
 - Load saved expenses when the application starts.
+- Update JSON records when expenses are added or deleted.
+- Handle missing or invalid data files gracefully.
 
----
-
-# 2. Technology Stack
+## 4. Technology Stack
 
 | Technology | Purpose |
 |---|---|
 | Python | Main programming language |
 | Tkinter | Desktop graphical interface |
+| ttk | UI styling and widgets |
 | JSON | Local data storage |
 | Git | Version control |
 | VS Code | Code editor |
 | GitHub Copilot | AI coding assistant |
 | GitHub Spec Kit | Spec-Driven Development |
 
----
-
-# 3. Project Structure
+## 5. Project Structure
 
 ```text
 expense-tracker/
 │
 ├── .specify/
-│   └── Spec Kit templates and scripts
+│   ├── memory/
+│   ├── scripts/
+│   └── templates/
 │
 ├── specs/
-│   └── Feature specifications and plans
+│   └── 001-expense-tracker/
+│       ├── spec.md
+│       ├── plan.md
+│       ├── research.md
+│       ├── data-model.md
+│       ├── quickstart.md
+│       └── tasks.md
 │
-├── main.py
 ├── expense_tracker/
 │   ├── __init__.py
 │   ├── dashboard.py
@@ -57,36 +85,112 @@ expense-tracker/
 ├── data/
 │   └── expenses.json
 │
-└── README.md
+├── main.py
+├── README.md
+└── PROMPT.md
 ```
 
----
+### Important Files
 
-# 4. What Is Spec-Driven Development?
+| File | Description |
+|---|---|
+| main.py | Application entry point |
+| dashboard.py | Handles the desktop interface |
+| expense_manager.py | Manages expense operations |
+| storage.py | Handles JSON data storage |
+| expenses.json | Stores expense records |
+| README.md | Project documentation |
+| PROMPT.md | SDD commands and Copilot prompts |
 
-Spec-Driven Development is a software development approach where specifications guide the implementation.
+## 7. SDD Workflow
 
-Instead of directly writing code, we first define what the application should do.
+The project follows these stages:
 
-We then create a technical plan, break it into tasks, implement the application, and validate the results.
+### 1. Project Initialization
 
-## SDD Workflow
+Initialize the project using GitHub Spec Kit.
 
-1. Initialize the project.
-2. Create the Constitution.
-3. Specify requirements.
-4. Clarify requirements.
-5. Create the implementation plan.
-6. Generate development tasks.
-7. Analyze consistency.
-8. Implement the application.
-9. Test and validate the application.
+### 2. Constitution
 
----
+Define project-wide principles, coding standards, technology restrictions, and development guidelines.
 
-# 5. Installation and Setup
+### 3. Specify
 
-## Step 1: Install uv
+Define application requirements, user stories, features, and acceptance criteria.
+
+### 4. Clarify
+
+Identify missing or ambiguous requirements and improve the specification.
+
+### 5. Plan
+
+Create the technical implementation plan, architecture, data model, and development approach.
+
+### 6. Tasks
+
+Break the approved implementation plan into smaller development activities.
+
+### 7. Analyze
+
+Check consistency between the constitution, specification, plan, and tasks.
+
+### 8. Implement
+
+Use GitHub Copilot to implement the approved development tasks.
+
+### 9. Run and Verify
+
+Launch the application and manually verify its main functionality.
+
+## 8. Installation and Setup
+
+### Prerequisites
+
+Install the following software:
+
+- Python 3.11 or later
+- Git
+- Visual Studio Code
+- GitHub Copilot extension
+- GitHub Spec Kit
+
+### Step 1: Install Python
+
+Download Python:
+
+https://www.python.org/downloads/
+
+On Windows, enable the Add Python to PATH option during installation.
+
+Verify:
+
+```powershell
+python --version
+```
+
+### Step 2: Install Git
+
+Download:
+
+https://git-scm.com/downloads
+
+Verify:
+
+```powershell
+git --version
+```
+
+### Step 3: Install VS Code
+
+Download:
+
+https://code.visualstudio.com/
+
+Install the Microsoft Python extension and GitHub Copilot extension.
+
+Sign in to GitHub Copilot.
+
+### Step 4: Install uv
 
 Open PowerShell:
 
@@ -100,7 +204,7 @@ Verify:
 uv --version
 ```
 
-## Step 2: Install GitHub Spec Kit
+### Step 5: Install GitHub Spec Kit
 
 ```powershell
 uv tool install specify-cli
@@ -112,385 +216,47 @@ Verify:
 specify version
 ```
 
----
+## 9. Project Initialization
 
-# 6. Initialize the Project
-
-Run:
+Create the project:
 
 ```powershell
 specify init expense-tracker --integration copilot
 ```
 
-Navigate into the project:
+Navigate to the project:
 
 ```powershell
 cd expense-tracker
 ```
 
-Open VS Code:
+Open in VS Code:
 
 ```powershell
 code .
 ```
 
-### Purpose
+Follow any additional setup instructions displayed by Spec Kit.
 
-This initializes the project with the Spec Kit templates, scripts, and selected AI agent integration.
+## 10. SDD Commands
 
----
+The following commands are used during development.
 
-# 7. Constitution
+| Command | Purpose |
+|---|---|
+| `specify init` | Initializes the project |
+| `/speckit.constitution` | Defines project principles |
+| `/speckit.specify` | Defines application requirements |
+| `/speckit.clarify` | Clarifies requirements |
+| `/speckit.plan` | Creates implementation plan |
+| `/speckit.tasks` | Generates development tasks |
+| `/speckit.analyze` | Analyzes project consistency |
+| `/speckit.implement` | Implements the application |
 
-## Command
 
-```text
-/speckit.constitution
-```
+## 11. Running the Application
 
-## Purpose
-
-The Constitution defines the development principles and rules that must be followed throughout the project.
-
-## Copilot Prompt
-
-```text
-Create the constitution for a beginner-friendly
-Personal Expense Tracker application.
-
-Project principles:
-
-1. Use Python as the programming language.
-2. Use Tkinter for the desktop interface.
-3. Use JSON files for persistent data storage.
-4. Do not use SQL, SQLite or external databases.
-5. Follow modular programming principles.
-6. Keep the code readable and maintainable.
-7. Include error handling and automated testing.
-8. Validate user inputs.
-9. Keep dependencies minimal.
-
-Define development principles, coding standards,
-testing requirements and project constraints.
-```
-
-## Expected Result
-
-A project constitution containing:
-
-- Development principles.
-- Coding standards.
-- Technology restrictions.
-- Testing requirements.
-- Maintainability guidelines.
-
----
-
-# 8. Specify
-
-## Command
-
-```text
-/speckit.specify
-```
-
-## Purpose
-
-The Specify stage defines what the application should do.
-
-It describes application functionality without deciding the detailed implementation.
-
-## Copilot Prompt
-
-```text
-Create a specification for a Personal Expense Tracker.
-
-Application features:
-
-1. Add a new expense.
-2. View all recorded expenses.
-3. Delete an expense.
-4. Calculate total expenses.
-5. Categorize expenses.
-6. Display expense date.
-
-Each expense must contain:
-
-- Unique ID
-- Expense name
-- Amount
-- Category
-- Date
-
-Functional requirements:
-
-- Users can add expenses.
-- Users can view expenses.
-- Users can delete expenses.
-- Users can see total expenses.
-- Expenses must persist after application restart.
-
-Include:
-
-- User stories
-- Functional requirements
-- Non-functional requirements
-- Acceptance criteria
-- Input validation rules
-
-Follow the project constitution.
-
-Do not write implementation code at this stage.
-```
-
-## Expected Result
-
-A detailed feature specification, generally stored in a feature-specific folder under `specs/`.
-
-The specification should describe all required application behaviour.
-
----
-
-# 9. Clarify
-
-## Command
-
-```text
-/speckit.clarify
-```
-
-## Purpose
-
-Clarification identifies missing information and ambiguous requirements.
-
-## Copilot Prompt
-
-```text
-Review the current Expense Tracker specification.
-
-Identify:
-
-1. Missing requirements.
-2. Ambiguous requirements.
-3. Unclear user interactions.
-4. Missing validation rules.
-5. Potential error scenarios.
-6. Missing acceptance criteria.
-
-Ask focused clarification questions.
-
-Do not implement code.
-
-Ensure the final specification is clear,
-complete and consistent with the constitution.
-```
-
-## Expected Result
-
-An improved specification with clarified requirements.
-
-Answer the questions before proceeding.
-
----
-
-# 10. Plan
-
-## Command
-
-```text
-/speckit.plan
-```
-
-## Purpose
-
-The Plan stage decides how the approved requirements will be implemented.
-
-## Copilot Prompt
-
-```text
-Create the implementation plan for the Expense Tracker.
-
-Technical constraints:
-
-- Python
-- Tkinter
-- JSON file storage
-- Python standard library wherever possible
-
-Architecture:
-
-- Separate UI from business logic.
-- Create a dedicated JSON storage module.
-- Create an expense management module.
-- Include automated tests.
-- Handle missing or corrupted JSON files.
-
-Do not use SQLite or another database.
-
-Follow the approved specification and constitution.
-```
-
-## Expected Result
-
-A technical implementation plan describing:
-
-- Application architecture.
-- Modules and responsibilities.
-- Data structures.
-- Storage design.
-- Testing approach.
-- Implementation decisions.
-
----
-
-# 11. Tasks
-
-## Command
-
-```text
-/speckit.tasks
-```
-
-## Purpose
-
-Tasks breaks the technical plan into small development activities.
-
-## Copilot Prompt
-
-```text
-Break the approved implementation plan into
-small, ordered and testable development tasks.
-
-Include tasks for:
-
-1. Project structure.
-2. JSON storage.
-3. Expense management logic.
-4. Tkinter user interface.
-5. Input validation.
-6. Error handling.
-7. Unit testing.
-8. Integration testing.
-9. README documentation.
-10. SDD workflow documentation.
-
-Make tasks independently verifiable.
-
-Identify dependencies between tasks.
-```
-
-## Expected Result
-
-A tasks.md file containing an ordered checklist of development activities.
-
----
-
-# 12. Analyze
-
-## Command
-
-```text
-/speckit.analyze
-```
-
-## Purpose
-
-Analyze checks the consistency of the specification, implementation plan, and development tasks.
-
-## Copilot Prompt
-
-```text
-Analyze the current project artifacts.
-
-Check consistency between:
-
-1. Constitution.
-2. Feature specification.
-3. Implementation plan.
-4. Development tasks.
-
-Identify:
-
-- Missing requirements.
-- Contradictory decisions.
-- Uncovered features.
-- Missing implementation tasks.
-- Testing gaps.
-- Violations of project principles.
-
-Do not implement code.
-
-Provide a report and suggest corrections.
-```
-
-## Expected Result
-
-A consistency analysis report.
-
-Resolve important issues before implementation.
-
----
-
-# 13. Implement
-
-## Command
-
-```text
-/speckit.implement
-```
-
-## Purpose
-
-This stage performs the actual implementation of the approved development tasks.
-
-## Copilot Prompt
-
-```text
-Implement all approved development tasks.
-
-Follow:
-
-- Project constitution.
-- Approved specification.
-- Technical implementation plan.
-- Development tasks.
-
-Technical requirements:
-
-- Use Python.
-- Use Tkinter for the interface.
-- Use JSON for data persistence.
-- Do not use SQLite or any other database.
-- Use modular and readable code.
-- Include input validation.
-- Include error handling.
-- Write automated tests.
-
-Documentation requirements:
-
-- Create README.md.
-- Document the complete SDD workflow.
-- Include the exact commands and prompts used.
-- Explain installation and execution.
-- Document JSON storage.
-- Document testing procedures.
-
-Run relevant tests.
-
-Report completed tasks and failures.
-
-Do not silently skip incomplete tasks.
-```
-
-## Expected Result
-
-The actual Python application, JSON storage implementation, automated tests, and project documentation.
-
----
-
-# 14. Running the Application
-
-Open the project terminal.
+After implementation, open the project terminal.
 
 Run:
 
@@ -498,4 +264,63 @@ Run:
 python main.py
 ```
 
----
+The Personal Expense Tracker desktop application should open.
+
+## 12. JSON Data Storage
+
+The application uses JSON to store expense information locally.
+
+Example:
+
+```json
+[
+    {
+        "id": 1,
+        "name": "Lunch",
+        "amount": 150,
+        "category": "Food",
+        "date": "2026-11-27"
+    },
+    {
+        "id": 2,
+        "name": "Bus",
+        "amount": 50,
+        "category": "Travel",
+        "date": "2026-11-27"
+    }
+]
+```
+
+### How Storage Works
+
+1. The application reads existing expenses from the JSON file.
+2. New expenses are added to the expense collection.
+3. Updated records are saved to the JSON file.
+4. Deleted expenses are removed from the stored records.
+5. Saved expenses are loaded again when the application restarts.
+
+## 13. User Interface
+
+The application aims to provide a modern and user-friendly desktop experience.
+
+The planned interface includes:
+
+- Dashboard overview.
+- Sidebar navigation.
+- Expense summary cards.
+- Expense entry form.
+- Expense history table.
+- Category and date information.
+
+The actual interface should reflect the implemented features.
+
+## 14. Error Handling
+
+The application should handle common situations such as:
+
+- Empty expense names.
+- Invalid expense amounts.
+- Missing JSON files.
+- Invalid JSON content.
+- Missing or incomplete expense information.
+- Attempts to delete without selecting an expense.
