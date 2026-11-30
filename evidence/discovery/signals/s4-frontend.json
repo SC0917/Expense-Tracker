@@ -1,0 +1,9 @@
+{
+  "signals": [
+    {"id": "S4-add", "name": "Record an expense", "routes": [], "feature_folder": null, "evidence": ["src/dashboard.py:144-168", "src/dashboard.py:211-229"], "confidence_contribution": "LOW", "confidence_rule": "One UI source."},
+    {"id": "S4-history", "name": "Review expense history", "routes": [], "feature_folder": null, "evidence": ["src/dashboard.py:170-189", "src/dashboard.py:200-209"], "confidence_contribution": "LOW", "confidence_rule": "One UI source."},
+    {"id": "S4-delete", "name": "Delete an expense", "routes": [], "feature_folder": null, "evidence": ["src/dashboard.py:190-192", "src/dashboard.py:231-253"], "confidence_contribution": "LOW", "confidence_rule": "One UI source."},
+    {"id": "S4-summary", "name": "Review spending summary", "routes": [], "feature_folder": null, "evidence": ["src/dashboard.py:124-142", "src/dashboard.py:200-209"], "confidence_contribution": "LOW", "confidence_rule": "One UI source."}
+  ],
+  "navigation": {"type": "desktop sidebar", "evidence": ["src/dashboard.py:50-58", "src/dashboard.py:194-198"], "views": ["Dashboard", "Add Expense", "Expense History"]}
+}

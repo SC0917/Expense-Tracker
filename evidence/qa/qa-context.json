@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "capabilities": {
+    "BC-001": {
+      "test_coverage": {"unit": null, "integration": null, "e2e": null, "source": "proxy", "confidence": "LOW", "file_proxy": 0.0, "note": "The proxy is file mapping, not measured coverage at any test level."},
+      "automation_status": {"regression": "manual", "smoke": "not-collected", "contract": "absent", "performance": "not-collected"},
+      "testability": {"rating": "impeded", "findings_count": 3, "top_issues": ["TB-001 system date", "TB-002 UUID generation", "TB-003 desktop dialogs"]},
+      "defect_profile": {"open_defects": null, "flaky_tests": null, "change_velocity": "medium", "source": "not-collected", "velocity_source": "git-log", "note": "Defect and flaky histories not collected; velocity is based on scoped source files."},
+      "environments": {"coverage": [], "missing": [], "parity_issues": [], "declared": ["dev"], "status": "not-collected", "note": "Execution coverage and environment parity were not collected."},
+      "test_strategy_gaps": ["Manual verification results not collected; automated tests are explicitly out of scope."],
+      "sources": ["evidence/qa/test-inventory.json", "evidence/qa/coverage/coverage-map.json", "evidence/qa/testability/testability-findings.json", "evidence/qa/environments/environment-map.json", "evidence/qa/environments/ci-map.json"]
+    },
+    "BC-001-01": {
+      "test_coverage": {"unit": null, "integration": null, "e2e": null, "source": "proxy", "confidence": "LOW", "file_proxy": 0.0, "note": "The proxy is file mapping, not measured coverage at any test level."},
+      "automation_status": {"regression": "manual", "smoke": "not-collected", "contract": "absent", "performance": "not-collected"},
+      "testability": {"rating": "impeded", "findings_count": 3, "top_issues": ["TB-001 system date", "TB-002 UUID generation", "TB-003 desktop dialogs"]},
+      "defect_profile": {"open_defects": null, "flaky_tests": null, "change_velocity": "medium", "source": "not-collected", "velocity_source": "git-log"},
+      "environments": {"coverage": [], "missing": [], "parity_issues": [], "declared": ["dev"], "status": "not-collected"},
+      "test_strategy_gaps": ["Manual verification results not collected; automated tests are explicitly out of scope."],
+      "sources": ["evidence/qa/test-inventory.json", "evidence/qa/coverage/coverage-map.json", "evidence/qa/testability/testability-findings.json", "evidence/qa/environments/ci-map.json"]
+    },
+    "BC-001-02": {
+      "test_coverage": {"unit": null, "integration": null, "e2e": null, "source": "proxy", "confidence": "LOW", "file_proxy": 0.0, "note": "The proxy is file mapping, not measured coverage at any test level."},
+      "automation_status": {"regression": "manual", "smoke": "not-collected", "contract": "absent", "performance": "not-collected"},
+      "testability": {"rating": "good", "findings_count": 0, "top_issues": [], "note": "No scan finding specifically attached; this is not proof of unrestricted testability."},
+      "defect_profile": {"open_defects": null, "flaky_tests": null, "change_velocity": "medium", "source": "not-collected", "velocity_source": "git-log"},
+      "environments": {"coverage": [], "missing": [], "parity_issues": [], "declared": ["dev"], "status": "not-collected"},
+      "test_strategy_gaps": ["Manual verification results not collected; automated tests are explicitly out of scope."],
+      "sources": ["evidence/qa/test-inventory.json", "evidence/qa/coverage/coverage-map.json", "evidence/qa/testability/testability-findings.json", "evidence/qa/environments/ci-map.json"]
+    },
+    "BC-001-03": {
+      "test_coverage": {"unit": null, "integration": null, "e2e": null, "source": "proxy", "confidence": "LOW", "file_proxy": 0.0, "note": "The proxy is file mapping, not measured coverage at any test level."},
+      "automation_status": {"regression": "manual", "smoke": "not-collected", "contract": "absent", "performance": "not-collected"},
+      "testability": {"rating": "good", "findings_count": 0, "top_issues": [], "note": "No scan finding specifically attached; this is not proof of unrestricted testability."},
+      "defect_profile": {"open_defects": null, "flaky_tests": null, "change_velocity": "medium", "source": "not-collected", "velocity_source": "git-log"},
+      "environments": {"coverage": [], "missing": [], "parity_issues": [], "declared": ["dev"], "status": "not-collected"},
+      "test_strategy_gaps": ["Manual verification results not collected; automated tests are explicitly out of scope."],
+      "sources": ["evidence/qa/test-inventory.json", "evidence/qa/coverage/coverage-map.json", "evidence/qa/testability/testability-findings.json", "evidence/qa/environments/ci-map.json"]
+    }
+  }
+}

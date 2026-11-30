@@ -1,0 +1,8 @@
+{
+  "scope": "Application sources and root manifests; excludes BrownKit's bundled sample and tooling.",
+  "manifests": [],
+  "dependencies": [],
+  "observed_standard_library": {"modules": ["tkinter", "json", "pathlib", "tempfile", "uuid"], "evidence": ["main.py:3-6", "src/dashboard.py:3-5", "src/expense_manager.py:3-6", "src/storage.py:3-6"], "confidence": "HIGH"},
+  "cve_lookup": "not-collected",
+  "reason": "No vulnerability data source wired in; absence of a manifest is not proof of vulnerability-free runtime dependencies."
+}

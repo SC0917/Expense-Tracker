@@ -1,0 +1,12 @@
+{
+  "signals": [
+    {
+      "id": "S3-startup",
+      "name": "Application startup and expense loading",
+      "entry_points": [{"type": "desktop-process", "name": "main", "file": "main.py:13-34"}],
+      "confidence_contribution": "LOW",
+      "confidence_rule": "One observed process entry point; no independent domain corroboration.",
+      "notes": "The process initializes local JSON storage and the Tkinter interface. No server, job, or message-consumer entry point was found in the application modules."
+    }
+  ]
+}

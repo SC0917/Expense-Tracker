@@ -1,0 +1,6 @@
+{
+  "declared": ["dev"],
+  "configured_deployments": {"source": "not-collected", "reason": "No application deployment pipeline was found."},
+  "signals": [{"environment": "dev", "file": "evidence/context.json", "lines": "31", "confidence": "HIGH", "confidence_rule": "User-declared during initialization."}],
+  "drift": {"source": "not-collected", "reason": "No deployment configuration was available for comparison; dev is not assumed to require a deployment pipeline."}
+}

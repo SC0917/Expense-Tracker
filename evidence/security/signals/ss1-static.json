@@ -1,0 +1,14 @@
+{
+  "credential_scan": {
+    "source": "BrownKit regex helper",
+    "scope": ["main.py", "src/__init__.py", "src/dashboard.py", "src/expense_manager.py", "src/storage.py"],
+    "findings": [],
+    "limitations": "Pattern-based scan only; no claim that all secrets or security issues were detected."
+  },
+  "signals": [
+    {"id": "SS1-001", "category": "input-validation", "pattern": "required text, positive amount, and calendar date validation", "file": "src/expense_manager.py", "lines": "21-48", "confidence": "HIGH", "confidence_rule": "Directly observed validation in source."},
+    {"id": "SS1-002", "category": "input-validation", "pattern": "loaded record shape, UUID and duplicate ID validation", "file": "src/expense_manager.py", "lines": "87-115", "confidence": "HIGH", "confidence_rule": "Directly observed record checks."},
+    {"id": "SS1-003", "category": "auth-authz", "pattern": "local single-user application without application password or encryption", "file": "specs/002-expense-dashboard/plan.md", "lines": "28-38", "confidence": "HIGH", "confidence_rule": "Explicit design constraint; not an assessment of OS protections."}
+  ],
+  "tls": {"source": "not-collected", "reason": "No network endpoint or TLS configuration found in the scoped application source; local desktop application."}
+}

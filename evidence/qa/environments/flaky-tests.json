@@ -1,0 +1,4 @@
+{
+  "source": "not-collected",
+  "reason": "No flaky-test history supplied; automated tests are out of scope."
+}

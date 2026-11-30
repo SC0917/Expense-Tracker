@@ -1,0 +1,8 @@
+{
+  "findings": [
+    {"id": "TB-001", "severity": "impedes", "pattern": "direct-clock-access", "file": "src/dashboard.py", "line": 33, "snippet": "date.today().isoformat()", "recommended_seam": "If future manual verification needs a fixed date, allow the displayed date to be set explicitly; no refactor is requested.", "confidence": "HIGH", "confidence_rule": "Direct source inspection."},
+    {"id": "TB-002", "severity": "impedes", "pattern": "direct-random-id-generation", "file": "src/expense_manager.py", "line": 83, "snippet": "str(uuid4())", "recommended_seam": "For reproducible IDs if ever needed, consider an ID provider; no automated tests or refactor are requested.", "confidence": "HIGH", "confidence_rule": "Direct source inspection."},
+    {"id": "TB-003", "severity": "impedes", "pattern": "desktop-widget-and-dialog-coupling", "file": "src/dashboard.py", "line": 218, "snippet": "messagebox.showerror(...)", "recommended_seam": "Manual verification requires a desktop and interaction with dialogs; the manager is already separate from the UI.", "confidence": "HIGH", "confidence_rule": "Direct widget and dialog calls observed."}
+  ],
+  "notes": ["These are raw signals, not instructions to add tests or change code."]
+}

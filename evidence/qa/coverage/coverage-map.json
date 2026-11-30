@@ -1,0 +1,13 @@
+{
+  "source": "proxy",
+  "confidence": "LOW",
+  "confidence_rule": "File-level test mapping only; no coverage report was supplied.",
+  "formula": "min(1.0, tested significant files / significant files)",
+  "packages": [
+    {"package": "src", "significant_files": ["src/dashboard.py", "src/expense_manager.py", "src/storage.py"], "tested_files": [], "proxy_coverage": 0.0, "source": "proxy", "confidence": "LOW", "confidence_rule": "No scoped automated test-to-file mappings found.", "evidence": ["evidence/qa/test-inventory.json", "src/"]}
+  ],
+  "excluded": [{"file": "main.py", "reason": "Entry-point wrapper"}, {"file": "src/__init__.py", "reason": "Package marker"}],
+  "unreached_entry_points": [{"file": "main.py", "lines": "13-34", "source": "proxy", "confidence": "LOW", "reason": "No automated upstream test mapping found; runtime execution was not measured."}],
+  "branch_coverage": {"source": "not-collected", "reason": "No coverage report provided."},
+  "notes": ["Proxy 0% is not measured execution coverage or a recommendation to add automated tests. The agreed target is zero and manual verification is documented."]
+}

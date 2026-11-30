@@ -1,0 +1,16 @@
+{
+  "signals": [
+    {
+      "id": "SS4-001",
+      "classification": "financial",
+      "entity": "Expense",
+      "fields": ["id", "name", "amount", "category", "date"],
+      "source": "src/expense_manager.py:73-79",
+      "read_write_evidence": ["main.py:16-18", "src/expense_manager.py:105-115", "src/expense_manager.py:127-142", "src/storage.py:17-46"],
+      "confidence": "HIGH",
+      "confidence_rule": "Expense record and persistence fields directly observed.",
+      "notes": "Descriptions and categories may reveal personal spending details; actual data values were not inspected or copied."
+    }
+  ],
+  "other_classifications": {"source": "not-collected", "reason": "No authentication, health, or explicitly regulated data model was identified in the scoped application; no compliance target was declared."}
+}

@@ -1,0 +1,8 @@
+{
+  "scope": "Application sources only; excludes BrownKit extension, bundled examples, and user data.",
+  "signals": [
+    {"id": "S1-expense-manager", "name": "expense_manager", "path": "src/expense_manager.py", "domain_suggestive": true, "reason": "Expense management is named directly in the module.", "confidence_contribution": "HIGH", "file_count": 1, "loc_estimate": 142},
+    {"id": "S1-dashboard", "name": "dashboard", "path": "src/dashboard.py", "domain_suggestive": false, "reason": "Dashboard identifies an interface layer rather than a separate domain.", "confidence_contribution": "LOW", "file_count": 1, "loc_estimate": 253},
+    {"id": "S1-storage", "name": "storage", "path": "src/storage.py", "domain_suggestive": false, "reason": "Storage is a generic technical layer.", "confidence_contribution": "LOW", "file_count": 1, "loc_estimate": 46}
+  ]
+}

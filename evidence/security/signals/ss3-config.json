@@ -1,0 +1,9 @@
+{
+  "scope": "Application root and .github; excludes extension tooling and bundled examples.",
+  "signals": [
+    {"id": "SS3-001", "category": "local-data-path", "pattern": "JSON data path relative to application root", "file": "main.py", "lines": "16-18", "confidence": "HIGH", "confidence_rule": "Path constructed directly in entry point."},
+    {"id": "SS3-002", "category": "safe-replacement", "pattern": "temporary file in destination directory followed by os.replace", "file": "src/storage.py", "lines": "26-38", "confidence": "HIGH", "confidence_rule": "Directly observed save path."}
+  ],
+  "infrastructure_config": {"source": "not-collected", "reason": "No application deployment, container, gateway, or CI configuration was found in the scoped root and .github directory."},
+  "logging_config": {"source": "not-collected", "reason": "No application logging configuration was found in the scoped source or root."}
+}

@@ -1,0 +1,8 @@
+{
+  "source": "not-collected",
+  "reason": "No application CI configuration found in the project root or .github; bundled BrownKit examples are excluded.",
+  "scanned_paths": [".github/", "Jenkinsfile", ".gitlab-ci.yml", "azure-pipelines.yml"],
+  "stages": [],
+  "coverage_thresholds": [],
+  "merge_blocking_gates": {"source": "not-collected", "reason": "Repository hosting branch-protection settings were not supplied."}
+}

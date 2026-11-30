@@ -1,0 +1,8 @@
+{
+  "QS1": {"file": "evidence/qa/test-inventory.json", "summary": "No scoped automated test files; manual verification guide exists."},
+  "QS2": {"file": "evidence/qa/coverage/coverage-map.json", "source": "proxy", "confidence": "LOW", "summary": "0 of 3 significant files have an automated test mapping; not measured coverage."},
+  "QS3": {"file": "evidence/qa/testability/testability-findings.json", "summary": "Three direct clock, ID generation, and UI interaction signals."},
+  "QS4": {"files": ["evidence/qa/environments/environment-map.json", "evidence/qa/environments/ci-map.json", "evidence/qa/environments/flaky-tests.json"], "summary": "Dev declared; no application CI config or flaky history collected."},
+  "defect_profile": {"source": "not-collected", "reason": "No defect export supplied."},
+  "scope_constraint": "No automated test suite or tests folder."
+}

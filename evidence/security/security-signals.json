@@ -1,0 +1,11 @@
+{
+  "findings": [
+    {"id": "SEC-SS1-001", "source": "SS1", "category": "input-validation", "severity_hint": "info", "evidence": [{"file": "src/expense_manager.py", "lines": "21-48"}], "confidence": "HIGH", "confidence_rule": "Direct source inspection.", "details": "security/signals/ss1-static.json#SS1-001"},
+    {"id": "SEC-SS1-002", "source": "SS1", "category": "loaded-record-validation", "severity_hint": "info", "evidence": [{"file": "src/expense_manager.py", "lines": "87-115"}], "confidence": "HIGH", "confidence_rule": "Direct source inspection.", "details": "security/signals/ss1-static.json#SS1-002"},
+    {"id": "SEC-SS1-003", "source": "SS1", "category": "local-protection-scope", "severity_hint": "info", "evidence": [{"file": "specs/002-expense-dashboard/plan.md", "lines": "28-38"}], "confidence": "HIGH", "confidence_rule": "Explicit design constraint.", "details": "security/signals/ss1-static.json#SS1-003"},
+    {"id": "SEC-SS3-001", "source": "SS3", "category": "local-data-path", "severity_hint": "info", "evidence": [{"file": "main.py", "lines": "16-18"}], "confidence": "HIGH", "confidence_rule": "Direct source inspection.", "details": "security/signals/ss3-config.json#SS3-001"},
+    {"id": "SEC-SS3-002", "source": "SS3", "category": "safe-replacement", "severity_hint": "info", "evidence": [{"file": "src/storage.py", "lines": "26-38"}], "confidence": "HIGH", "confidence_rule": "Direct source inspection.", "details": "security/signals/ss3-config.json#SS3-002"},
+    {"id": "SEC-SS4-001", "source": "SS4", "category": "financial-data", "severity_hint": "info", "evidence": [{"file": "src/expense_manager.py", "lines": "73-79"}], "confidence": "HIGH", "confidence_rule": "Direct model inspection.", "details": "security/signals/ss4-data-sensitivity.json#SS4-001"}
+  ],
+  "ss2": {"source": "not-collected", "reason": "No application package manifest or wired vulnerability data source; see security/security-dependencies.json."}
+}

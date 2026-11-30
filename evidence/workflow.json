@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "pipeline": "EDCR",
+  "phases": {
+    "init": {"status": "completed", "started_at": "2026-11-30T06:30:18Z", "completed_at": "2026-11-30T06:30:18Z", "artifacts": ["evidence/context.json", "evidence/workflow.json"]},
+    "scan": {
+      "status": "completed",
+      "started_at": "2026-11-30T06:33:33Z",
+      "completed_at": "2026-11-30T06:36:25Z",
+      "artifacts": [
+        "evidence/discovery/candidates.md",
+        "evidence/discovery/signals/s1-packages.json",
+        "evidence/discovery/signals/s2-schema.json",
+        "evidence/discovery/signals/s3-entrypoints.json",
+        "evidence/discovery/signals/s4-frontend.json",
+        "evidence/security/security-signals.json",
+        "evidence/security/security-dependencies.json",
+        "evidence/security/signals/ss1-static.json",
+        "evidence/security/signals/ss3-config.json",
+        "evidence/security/signals/ss4-data-sensitivity.json",
+        "evidence/qa/qa-signals.json",
+        "evidence/qa/test-inventory.json",
+        "evidence/qa/coverage/coverage-map.json",
+        "evidence/qa/testability/testability-findings.json",
+        "evidence/qa/environments/environment-map.json",
+        "evidence/qa/environments/ci-map.json",
+        "evidence/qa/environments/flaky-tests.json",
+        "evidence/workflow.json"
+      ]
+    },
+    "discover": {
+      "status": "completed",
+      "started_at": "2026-11-30T06:37:32Z",
+      "completed_at": "2026-11-30T06:41:18Z",
+      "artifacts": [
+        "evidence/discovery/analysis.md",
+        "evidence/discovery/coverage.md",
+        "evidence/discovery/coverage-summary.json",
+        "evidence/discovery/l1-capabilities.md",
+        "evidence/discovery/l2-capabilities.md",
+        "evidence/discovery/domain-model.md",
+        "evidence/security/security-context.json",
+        "evidence/qa/qa-context.json",
+        "evidence/workflow.json"
+      ]
+    },
+    "report": {"status": "pending", "started_at": null, "completed_at": null, "artifacts": []},
+    "assess": {"status": "pending", "started_at": null, "completed_at": null, "artifacts": []},
+    "generate": {"status": "pending", "started_at": null, "completed_at": null, "artifacts": []},
+    "scaffold": {"status": "pending", "started_at": null, "completed_at": null, "artifacts": []},
+    "finish": {"status": "pending", "started_at": null, "completed_at": null, "artifacts": []}
+  },
+  "adaptations": {
+    "db_schema_analysis": "skip",
+    "frontend_analysis": "auto",
+    "coverage_source": "proxy"
+  },
+  "notes": [
+    "ndepend_export: not-collected (not available)",
+    "db_schema_export: not-collected (no database)",
+    "coverage_report: not-collected (not available)",
+    "flaky_test_history: not-collected (not available)",
+    "defect_export: not-collected (not available)",
+    "entry_point_list: not-collected (not available)",
+    "tools.test_runner: not-collected (automated tests are out of scope)",
+    "tools.build: not-collected (not available)",
+    "tools.lint: not-collected (not available)",
+    "JSON files are the persistent storage; no database or database migration is in scope.",
+    "Zero coverage targets mean no automated coverage requirement, not measured coverage. Do not generate automated tests or a tests folder.",
+    "Coverage proxy is a pipeline fallback, not an instruction to add automated tests.",
+    "Architecture is the detector's monolith hint; the application is modular.",
+    "The classic pyramid value is a schema default, not a requirement for automated testing.",
+    "Exclude .specify/extensions/brownkit and its bundled sample from application discovery; detector results from that sample are not project evidence.",
+    "db_schema: not-collected (no DB dependency detected and no schema export provided)",
+    "tls: not-collected (no network endpoint or TLS configuration found in the scoped desktop application)",
+    "cve_lookup: not-collected (no vulnerability data source wired in)",
+    "infrastructure_config: not-collected (no application deployment, container, gateway, or CI configuration found in scoped paths)",
+    "logging_config: not-collected (no application logging configuration found in scoped paths)",
+    "other_data_classifications: not-collected (no authentication, health, or explicitly regulated data model identified; no compliance target declared)",
+    "manual_verification_results: not-collected (the documented guide does not establish execution)",
+    "branch_coverage: not-collected (no coverage report provided)",
+    "configured_deployments: not-collected (no application deployment pipeline found)",
+    "environment_drift: not-collected (no deployment configuration available for comparison)",
+    "ci: not-collected (no application CI configuration found in scoped paths)",
+    "merge_blocking_gates: not-collected (repository branch-protection settings not supplied)",
+    "flaky_tests: not-collected (no flaky-test history supplied)",
+    "defect_profile: not-collected (no defect export supplied)",
+    "Five raw candidates recorded; the small application does not support 15 distinct evidence-backed candidates without artificial splitting.",
+    "blueprint_comparison: not-collected (no suitable detailed industry framework was established for a small personal desktop tracker; banking and enterprise process gaps would be speculative)",
+    "BC-001 QA: level-specific coverage, actual manual verification results, smoke execution, defect and flaky histories, and environment execution coverage remain not-collected; no automated tests are requested.",
+    "BC-001 Git velocity: six-month window since 2026-06-03, 3 repository commits, median 1 change per file; each mapped application source file has 1 commit and medium tier."
+  ]
+}

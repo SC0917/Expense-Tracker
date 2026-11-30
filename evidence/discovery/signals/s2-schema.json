@@ -1,0 +1,4 @@
+{
+  "source": "not-collected",
+  "reason": "no DB dependency detected and no schema export provided"
+}

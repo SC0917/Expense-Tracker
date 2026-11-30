@@ -1,0 +1,14 @@
+{
+  "scope": "Application root and src; excludes BrownKit extension tests and examples.",
+  "automated_tests": [],
+  "automated_test_inventory": {
+    "source": "scoped file inventory",
+    "confidence": "HIGH",
+    "confidence_rule": "No automated test files found among the root application files or src modules.",
+    "evidence": ["main.py", "src/"]
+  },
+  "manual_plans": [
+    {"level": "manual", "file": "specs/002-expense-dashboard/plan.md", "lines": "210-233", "confidence": "HIGH", "confidence_rule": "Documented manual verification guide.", "execution_status": "not-collected", "reason": "A documented plan does not establish that checks were performed."}
+  ],
+  "notes": ["Automated test suites and a tests folder are explicitly out of scope."]
+}

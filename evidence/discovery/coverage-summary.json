@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "actual": 1.0,
+  "target": 0.9,
+  "mapped": 3,
+  "significant": 3,
+  "orphans": 0,
+  "dead_code": 0
+}

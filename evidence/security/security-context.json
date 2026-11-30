@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "derivation": {
+    "data_sensitivity": "SEC-SS4-001 identifies Expense as financial.",
+    "auth": "SEC-SS1-003 documents no application password or encryption; operating-system access controls were not assessed.",
+    "exposure": "SEC-SS3-001 identifies a local path and S3 records a desktop process, with no scoped internet entry point observed; internal is a classification, not a network security guarantee.",
+    "criticality": "HIGH follows BrownKit's rule for financial data; this is not an assessed vulnerability severity.",
+    "storage_boundary": "SEC-SS3-001 and SEC-SS3-002 show access to the local filesystem."
+  },
+  "capabilities": {
+    "BC-001": {
+      "security_context": {"data_sensitivity": ["financial"], "auth_required": false, "auth_mechanisms": [], "external_exposure": "internal", "criticality": "high", "sensitive_operations": ["create, view, summarize, and delete expense records"], "trust_boundaries_crossed": ["application to local filesystem"], "sources": ["SEC-SS1-001", "SEC-SS1-002", "SEC-SS1-003", "SEC-SS3-001", "SEC-SS3-002", "SEC-SS4-001"]}
+    },
+    "BC-001-01": {
+      "security_context": {"data_sensitivity": ["financial"], "auth_required": false, "auth_mechanisms": [], "external_exposure": "internal", "criticality": "high", "sensitive_operations": ["create and delete expense records"], "trust_boundaries_crossed": ["application to local filesystem"], "sources": ["SEC-SS1-001", "SEC-SS1-002", "SEC-SS1-003", "SEC-SS3-001", "SEC-SS3-002", "SEC-SS4-001"]}
+    },
+    "BC-001-02": {
+      "security_context": {"data_sensitivity": ["financial"], "auth_required": false, "auth_mechanisms": [], "external_exposure": "internal", "criticality": "high", "sensitive_operations": ["view expense records"], "trust_boundaries_crossed": ["application to local filesystem on startup"], "sources": ["SEC-SS1-003", "SEC-SS3-001", "SEC-SS4-001"]}
+    },
+    "BC-001-03": {
+      "security_context": {"data_sensitivity": ["financial"], "auth_required": false, "auth_mechanisms": [], "external_exposure": "internal", "criticality": "high", "sensitive_operations": ["view spending total and count"], "trust_boundaries_crossed": ["application to local filesystem on startup"], "sources": ["SEC-SS1-003", "SEC-SS3-001", "SEC-SS4-001"]}
+    }
+  }
+}
