@@ -312,6 +312,10 @@ The planned interface includes:
 - Expense history table.
 - Category and date information.
 
+In Expense History, type in **Search by name** to filter the table as you
+type. Matching ignores letter case; clear the search to show all expenses.
+Searching does not change saved expenses or dashboard totals.
+
 The actual interface should reflect the implemented features.
 
 ## 14. Error Handling

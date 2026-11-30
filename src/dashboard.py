@@ -34,6 +34,7 @@ class ExpenseApp:
         self.total_var = tk.StringVar()
         self.count_var = tk.StringVar()
         self.empty_var = tk.StringVar()
+        self.search_var = tk.StringVar()
 
         shell = ttk.Frame(root, style="Page.TFrame")
         shell.pack(fill="both", expand=True)
@@ -71,6 +72,7 @@ class ExpenseApp:
         self._build_dashboard(self.views["dashboard"])
         self._build_form(self.views["add"])
         self._build_history(self.views["history"])
+        self.search_var.trace_add("write", lambda *_: self._refresh_history())
         self.refresh()
         self.show_view("dashboard")
 
@@ -169,6 +171,10 @@ class ExpenseApp:
 
     def _build_history(self, parent: ttk.Frame) -> None:
         self._heading(parent, "Expense History", "Review your records and remove an expense if needed.")
+        search = ttk.Frame(parent, style="Page.TFrame")
+        search.pack(fill="x", pady=(0, 12))
+        ttk.Label(search, text="Search by name", style="Page.TLabel").pack(side="left", padx=(0, 12))
+        ttk.Entry(search, textvariable=self.search_var, style="Field.TEntry").pack(side="left", fill="x", expand=True)
         table_frame = ttk.Frame(parent, style="Card.TFrame", padding=12)
         table_frame.pack(fill="both", expand=True)
         columns = ("id", "name", "amount", "category", "date")
@@ -198,15 +204,28 @@ class ExpenseApp:
         self.views[selected].pack(fill="both", expand=True)
 
     def refresh(self) -> None:
-        self.tree.delete(*self.tree.get_children())
-        expenses = self.manager.list_expenses()
-        for expense in expenses:
-            self.tree.insert("", "end", iid=expense.id, values=(
-                expense.id, expense.name, expense.amount, expense.category, expense.date,
-            ))
-        self.empty_var.set("" if expenses else "No expenses recorded.")
+        self._refresh_history()
         self.total_var.set(self.manager.total())
         self.count_var.set(str(self.manager.count()))
+
+    def _refresh_history(self) -> None:
+        selected = self.tree.selection()
+        self.tree.delete(*self.tree.get_children())
+        expenses = self.manager.list_expenses()
+        term = self.search_var.get().strip().casefold()
+        for expense in expenses:
+            if term in expense.name.casefold():
+                self.tree.insert("", "end", iid=expense.id, values=(
+                    expense.id, expense.name, expense.amount, expense.category, expense.date,
+                ))
+        if selected and self.tree.exists(selected[0]):
+            self.tree.selection_set(selected[0])
+        if not expenses:
+            self.empty_var.set("No expenses recorded.")
+        elif not self.tree.get_children():
+            self.empty_var.set("No expenses match your search.")
+        else:
+            self.empty_var.set("")
 
     def add_expense(self) -> None:
         try:
